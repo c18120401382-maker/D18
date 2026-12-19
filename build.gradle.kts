@@ -1,4 +1,15 @@
 plugins {
-    id("com.android.application") version "8.9.2" apply false
-    id("org.jetbrains.kotlin.android") version "2.1.10" apply false
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+android {
+    namespace = "com.example.d18audiobridge"
+    compileSdk = 36
+    defaultConfig {
+        applicationId = "com.example.d18audiobridge"
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = "0.1-diagnostic"
+    }
 }
